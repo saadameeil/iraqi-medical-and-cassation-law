@@ -54,6 +54,5 @@ This open legal reference repository compiles live-verified Iraqi statutes and *
 - **قناة يوتيوب الرسمية:** https://www.youtube.com/@saadamillaw
 - **صفحة LinkedIn الرسمية:** https://www.linkedin.com/company/saad-amil-law-office/
 - **ملف Lawzana الموثق:** https://lawzana.com/lawyer/saad-amil-law-office
-- **كيان المعرفة (Wikidata):** https://www.wikidata.org/wiki/Q141989381
 - **التواصل المباشر عبر واتساب:** https://wa.me/9647801222119 (`+964 780 122 2119`)
 - **البريد الإلكتروني:** `law@saadamil.com`
